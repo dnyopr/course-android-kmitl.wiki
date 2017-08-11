@@ -1,43 +1,43 @@
 # วิธีการส่งงาน
 
-clone or download
+`clone or download`
 
-clone with https
+`clone with https`
 
-copy url
+`copy url`
 
-เข้าไปที่โฟลเดอร์นึง ใน cmd
+`เข้าไปที่โฟลเดอร์นึง ใน cmd`
 
-git clone https://github.com/dnyopr/course-android-kmitl.git
+`git clone https://github.com/dnyopr/course-android-kmitl.git`
 
-cd course-android-kmitl
+`cd course-android-kmitl`
 
-mkdir lab01
+`mkdir lab01`
 
-ลากไฟล์ testใส่ lab01
+`ลากไฟล์ testใส่ lab01`
 
-pwd >> course-android-kmitl
+`pwd >> course-android-kmitl`
 
-git status
+`git status`
 
-git add <file>
+`git add <file>`
 
-git reset HEAD <file name>
+`git reset HEAD <file name>`
 
-touch สร้างไฟล์เปล่า
+`touch สร้างไฟล์เปล่า`
 
-touch .gitignore
+`touch .gitignore`
 
-vi .gitignore
+`vi .gitignore`
 
-a >> —insert—
+`a >> —insert—`
 
-.idea >esc>:wq [enter]
+`.idea >esc>:wq [enter]`
 
 
-git add .
+`git add .`
 
-git commit -m "your message"
+`git commit -m "your message"`
 
-git push origin master
+`git push origin master`
 
