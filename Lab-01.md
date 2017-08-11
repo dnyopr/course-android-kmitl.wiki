@@ -6,7 +6,7 @@
 
 `copy url`
 
-`เข้าไปที่โฟลเดอร์นึง ใน cmd`
+เข้าไปที่โฟลเดอร์นึง ใน cmd
 
 `git clone https://github.com/dnyopr/course-android-kmitl.git`
 
@@ -14,7 +14,7 @@
 
 `mkdir lab01`
 
-`ลากไฟล์ testใส่ lab01`
+ลากไฟล์ testใส่ lab01
 
 `pwd >> course-android-kmitl`
 
@@ -24,7 +24,7 @@
 
 `git reset HEAD <file name>`
 
-`touch สร้างไฟล์เปล่า`
+touch สร้างไฟล์เปล่า
 
 `touch .gitignore`
 
@@ -40,4 +40,3 @@
 `git commit -m "your message"`
 
 `git push origin master`
-
