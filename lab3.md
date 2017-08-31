@@ -21,13 +21,32 @@ go CMD
 
 ## view
 มีสองกลุ่ม
--widgets อะไรก็ตามที่โชว์บนจอ
--container เป็นตู้ของview มีviewอยู่เยอะแยะแต่ไม่ได้แสดงผล ส่วนมากเป็นlayoutต่างๆ
+* widgets อะไรก็ตามที่โชว์บนจอ
+* container เป็นตู้ของview มีviewอยู่เยอะแยะแต่ไม่ได้แสดงผล ส่วนมากเป็นlayoutต่างๆ
 
 
 ***
 
 
 ## workshop
-option+ent
-command click to create method
+_option_+_ent_
+
+_command_ + [click] to create method
+
+`dotView = (DotView) findViewById(R.id.dotView);` เพื่อเรียกใช้IDจากหน้าview 
+
+_**ระวัง!!!**_ ไฟล์ R เสีย นะจ๊ะ
+
+ `dotView.getHeight()` `dotView.getWidth()`
+สามารถเรียกว่าค่าสูง ความยาวมาจากหน้าจอได้
+
+`.invalidate();` คือการรีเซ็ตหน้าจอ แล้วเรียกค่าปัจจุบันมาแสดงผล
+
+`private Paint paint;` จะมีพวกคำสั่งเกี่ยวกับการสร้างภาพ ลงสีตั่งต่าง
+เช่น
+
+`paint.setColor(Color.rgb(255,255,255));`
+คือการตั้งค่าสีเป็นแบบ RGB แต่ก็สามารถทำแบบอื่นได้
+
+`<array>.clear();` คือการล้างค่าarray
+
