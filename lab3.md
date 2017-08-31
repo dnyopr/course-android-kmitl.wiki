@@ -50,3 +50,20 @@ _**ระวัง!!!**_ ไฟล์ R เสีย นะจ๊ะ
 
 `<array>.clear();` คือการล้างค่าarray
 
+ใช้ **Listener** เพื่อดักจับ action ที่เกิดขึ้นนนนนน
+
+***
+
+## หลักการทำงาน
+**MainActivity**
+* onTouchEvent เพื่อดัก action ที่เป็นการกดลงที่หน้าจอ และเก็บค่า x y ที่กดมา
+* onRandomDot สร้างตัวแปรต่างๆ สร้างตำแหน่งโดยการrandomค่าX,Y และ new Object ชื่อ Dot ขึ้นมาเก็บค่า listener, x, y, รีศมี, ค่าสี RGB
+* ClearDots ทำหน้าที่ลบ dot ทั้งหมดบนหน้า
+* onDotChanged เอาค่า dot ใหม่ไปแทนอันเดิม เพื่อแสดงผลตอนresetหน้าจอ
+
+**DotView**
+* มีการสร้าง array ที่นี่
+* onDraw เป็นmethod ที่ใช้วาดวงกลม >> `canvas.drawCircle(d.getCenterX(), d.getCenterY(), 50, paint);`
+
+**Dot**
+* set get นู่นนั่นนี่ :)
