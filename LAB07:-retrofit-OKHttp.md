@@ -27,3 +27,7 @@ workshop
 `RecyclerView` การแสดงผลแบบlist ใช้แทบทุกแอพเลย
 
 เมื่อก่อนมี listView แต่มันยากอ่ะ
+
+go google
+-glide
+-gson
