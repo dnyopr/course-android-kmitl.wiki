@@ -31,3 +31,5 @@ workshop
 go google
 -glide
 -gson
+
+https://us-central1-retrofit-course.cloudfunctions.net/getProfile?user=android
